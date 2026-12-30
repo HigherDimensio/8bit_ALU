@@ -1,0 +1,9 @@
+{
+  "DESIGN_NAME": "alu",
+  "VERILOG_FILES": "dir::alu.sv",
+  "CLOCK_PORT": null,
+  "CLOCK_PERIOD": 55,
+  "SET_INPUT_DELAY": 0,
+  "oUTP_OUTPUT_DELAY": 0,
+  "MAX_FANOUT_CONSTRAINT": 6
+}
